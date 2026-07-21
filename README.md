@@ -1,6 +1,6 @@
-# L3MON Installation on Android via Termux (2025)
+# L3MON Installation on Android via Termux (2026)
 <h1 align="center">
-  <a href="https://youtu.be/mUH2Is-zNlE">🎥 Demo Video: Full set-up</a>
+  <a href="https://lE">🎥 Full set-up Demo Video</a>
 </h1>
 
 ## 📦 Installation Commands
@@ -15,7 +15,7 @@ apt update && apt upgrade -y
 pkg install wget jq coreutils -y
 ```
 ```
-wget https://github.com/h2d-manyaa/L3MON-R4T/raw/refs/heads/main/L3MON.tar.gz
+wget https://github.com/debzero/L3MON/raw/refs/heads/main/L3MON.tar.gz
 ```
 
 # Setup Comands
