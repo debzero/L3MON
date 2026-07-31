@@ -38,9 +38,9 @@ bash pass
 ```
 bash delete 
 ```
-### Login Default Username and Password 🔑 
-# - Username `Master`
-# - Password `master`
+# Login Default Username and Password 🔑 
+- Username `Master`
+- Password `master`
 
 <details>
   <summary><h3>Login Page</h3></summary>
