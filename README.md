@@ -1,6 +1,6 @@
 # L3MON Installation on Android via Termux (2026)
 <h1 align="center">
-  <a href="https://lE">🎥 Full set-up Demo Video</a>
+  <a href="https://youtu.be/oYh1STKminY">🎥 Full set-up Demo Video</a>
 </h1>
 
 ## 📦 Installation Commands
@@ -38,6 +38,18 @@ bash pass
 ```
 bash delete 
 ```
+### Login Default Username and Password 🔑 
+# - Username `Master`
+# - Password `master`
+
+<details>
+  <summary><h3>Login Page</h3></summary>
+
+- **http://localhost:22533**
+- **Master**
+- **master**
+- **YouTube Channel ZeroXploid**
+</details>
 
 ## 📌 Contact Me  
 
